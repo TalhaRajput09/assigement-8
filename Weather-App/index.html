@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="search-box">
+
+        <input type="text" id="city" placeholder="Enter City Name">
+
+        <button id="searchBtn">Search</button>
+
+    </div>
+
+    <div class="weather">
+
+        <img id="icon" alt="Weather Icon">
+
+        <h1 id="temp">--°C</h1>
+
+        <h2 id="cityName">City</h2>
+
+        <div class="details">
+
+            <div>
+                <h3>Humidity</h3>
+                <p id="humidity">0%</p>
+            </div>
+
+            <div>
+                <h3>Wind</h3>
+                <p id="wind">0 km/h</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Axios pehle load hoga -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<!-- Phir tumhara JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
